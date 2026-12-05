@@ -10,7 +10,7 @@
   <a href="https://mrfall1.itch.io"><img src="https://img.shields.io/badge/itch.io-Playable%20Games-FA5C5C?style=flat&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
   <a href="https://www.credly.com/users/el-mehdi-hamte"><img src="https://img.shields.io/badge/Credly-Verified%20Badges-FF6B00?style=flat&logo=credly&logoColor=white" alt="Credly" /></a>
   <a href="https://stackoverflow.com/users/27289813/el-mehdi-hamte"><img src="https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=flat&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
-  <a href="https://hitmarker.net/agadirmahdi07"><img src="https://img.shields.io/badge/Hitmarker-Esports%20Profile-E11D48?style=flat" alt="Hitmarker" /></a>
+  <a href="https://hitmarker.net/el-mehdi-hamte"><img src="https://img.shields.io/badge/Hitmarker-Esports%20Profile-E11D48?style=flat" alt="Hitmarker" /></a>
   <a href="https://www.linkedin.com/in/mehdi-hamet/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/1Mrfall"><img src="https://img.shields.io/badge/X-@1Mrfall-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
 </p>
@@ -45,6 +45,6 @@
 ## Links & Contact
 - **Playable Games:** [mrfall1.itch.io](https://mrfall1.itch.io)
 - **Credentials:** [Credly](https://www.credly.com/users/el-mehdi-hamte) · [ORCID](https://orcid.org/0009-0008-4705-7684)
-- **Developer Profiles:** [Stack Overflow](https://stackoverflow.com/users/27289813/el-mehdi-hamte) · [Hitmarker](https://hitmarker.net/agadirmahdi07)
+- **Developer Profiles:** [Stack Overflow](https://stackoverflow.com/users/27289813/el-mehdi-hamte) · [Hitmarker](https://hitmarker.net/el-mehdi-hamte)
 - **Socials:** [LinkedIn](https://www.linkedin.com/in/mehdi-hamet/) · [X (@1Mrfall)](https://x.com/1Mrfall) · [Instagram (@1mr.fall)](https://www.instagram.com/1mr.fall/)
 - **Email:** [agadirmahdi07@gmail.com](mailto:agadirmahdi07@gmail.com)
