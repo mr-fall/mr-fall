@@ -1,4 +1,4 @@
-<img src="./mrfall.gif" width="100%" alt="El Mehdi Hamte | MrFall" />
+<img src="./mrfall.gif" width ="100%"/>
 
 <h1 align="center">El Mehdi Hamte | MrFall</h1>
 <p align="center">
